@@ -1,0 +1,14 @@
+# Virtual Environment
+.venv/
+
+# Local configuration and private keys
+.env
+
+# Local database and generated files
+*.db
+weather_data.csv
+
+# Python caches and system files
+__pycache__/
+*.pyc
+.streamlit/

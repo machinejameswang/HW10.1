@@ -1,0 +1,7 @@
+requests
+pandas
+streamlit
+folium
+streamlit-folium
+matplotlib
+python-dotenv
