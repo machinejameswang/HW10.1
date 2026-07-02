@@ -117,8 +117,7 @@ REGION_COORDS = {
 
 # Sidebar - Sync Controls
 with st.sidebar:
-    st.image("https://img.icons8.com/clouds/200/000000/weather.png", width=150)
-    st.markdown("### Weather Data Sync")
+    st.markdown("# 🌤️ Weather Sync")
     st.markdown("Fetch live weather data from open APIs and fallback local systems.")
     
     if st.button("🔄 Sync Live Data Now"):
